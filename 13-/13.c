@@ -1,4 +1,4 @@
-#define _CRT_SECURE_NO_WARNINGS
+п»ї#define _CRT_SECURE_NO_WARNINGS
 #include <stdio.h>
 #include <locale.h>
 
@@ -17,9 +17,9 @@ int main(void) {
     setlocale(LC_ALL, "RUS");
     char name[50], line[200];
 
-    printf("Введите ваше имя: ");
+    printf("Р’РІРµРґРёС‚Рµ РІР°С€Рµ РёРјСЏ: ");
     scanf("%49s", name);
-    printf("Привет, %s\n", name);
+    printf("РџСЂРёРІРµС‚ , %s\n", name);
 
 
     if (name[0] && name[1]) {
@@ -27,16 +27,16 @@ int main(void) {
         name[0] = name[1];
         name[1] = t;
     }
-    printf("После перестановки: Привет, %s\n", name);
+    printf("РџРѕСЃР»Рµ РїРµСЂРµСЃС‚Р°РЅРѕРІРєРё: РџСЂРёРІРµС‚, %s\n", name);
 
     int c;
     while ((c = getchar()) != '\n' && c != EOF);
 
-    printf("Введите строку: ");
+    printf("Р’РІРµРґРёС‚Рµ СЃС‚СЂРѕРєСѓ: ");
     if (fgets(line, sizeof(line), stdin)) {
-        printf("Было : %s", line);
+        printf("Р‘С‹Р»Рѕ : %s", line);
         del_first_letters(line);
-        printf("Стало: %s", line);
+        printf("РЎС‚Р°Р»Рѕ: %s", line);
     }
 
     return 0;
